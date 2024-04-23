@@ -78,29 +78,29 @@ Here is the step to create an AssetMod:
 		</ItemGroup>
 		<Copy SourceFiles="@(AdditionalFilesToDeploy)" DestinationFiles="@(AdditionalFilesToDeploy->'$(DeployDir)\%(RecursiveDir)%(Filename)%(Extension)')" />
 	</Target>
-    ```
+    ``` 
     <details>
     <summary>and it should now look like this.</summary>
 
     ![Copy CustomAssets Files](Images/AssetMod/image-8.png)
     </details>
 
-8. Now that you have ExtraAssetsImporter as dependency we can create create the radio mod.
+8. Now that you have ExtraAssetsImporter as dependency we can create create the asset mod.
     
     For that double click on the Mod.cs file and start by adding this line before the OnLoad method (there is an image under).
     ```c#
-    private string pathToCustomAssetsFolder;
+    private string pathToModFolder;
     ```
     
     Next add this lines in the OnLoad method (there is an image under).
     ```c#
-    pathToCustomAssetsFolder = $"{new FileInfo(asset.path).DirectoryName}\\CustomAssets" ;
+    pathToModFolder = $"{new FileInfo(asset.path).DirectoryName}";
 
-    ExtendedRadio.CustomRadios.RegisterCustomRadioDirectory(pathToCustomAssetsFolder);
+    ExtraAssetsImporter.EAI.LoadCustomAssets(pathToModFolder);
     ```
     And alos add this line in the OnDispose method (there is an image under).
     ```c#
-    ExtendedRadio.CustomRadios.UnRegisterCustomRadioDirectory(pathToCustomAssetsFolder);
+    ExtraAssetsImporter.EAI.UnLoadCustomAssets(pathToModFolder);
     ```
     <details>
     <summary>The content of the file should look like this.</summary>
