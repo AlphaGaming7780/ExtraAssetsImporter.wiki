@@ -1,6 +1,7 @@
 Welcome to the ExtraAssetsImporter wiki!
 
 # Table of content
-- Feature
-  - [Custom Brush]()
+- Importers
+  - [Custom Decals]()
   - [Custom Surface]()
+- Create an Assets Mod.
