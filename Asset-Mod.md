@@ -125,6 +125,6 @@ Here is the step to create an AssetMod:
 
 11. You can start the game and place your custom assets.
 
-12. To publish your assets mod [follow the step on the C:S 2 wiki](https://cs2.paradoxwikis.com/Modding_Toolchain#How_to_publish_a_Code_Mod) and for the Dependency ID put this one `NEED TO PUBLISH EAI FIRST`.
+12. To publish your assets mod read the [important information on the game wiki](https://cs2.paradoxwikis.com/Modding_Toolchain#Important_to_note) and [follow the step on the C:S 2 wiki](https://cs2.paradoxwikis.com/Modding_Toolchain#How_to_publish_a_Code_Mod) and for the Dependency ID put this one `NEED TO PUBLISH EAI FIRST`.
 
 If you need help, join one or the two discord mentioned in the [Community](https://github.com/AlphaGaming7780/ExtraAssetsImporter#community)
