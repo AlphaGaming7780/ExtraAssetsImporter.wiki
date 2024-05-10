@@ -17,7 +17,7 @@ The base colour map, is the texture of the surface, here is some example of _Bas
 ![_BaseColorMap](https://github.com/AlphaGaming7780/ExtraLandscapingTools/assets/69048433/5f3381bb-e913-4d4b-aef8-a95e365efc3b)
 ![_BaseColorMap](https://github.com/AlphaGaming7780/ExtraLandscapingTools/assets/69048433/87e3b156-12f6-4def-a9db-b9fa1d883137)
 
-## _NormalMap.png
+## _NormalMap
 The normal map, is the texture that add shadow to the surface, to create a 3D effect. It usually looks blue, but for the game it's pink.
 Unity already made a wiki on that [here](https://docs.unity3d.com/2018.3/Documentation/Manual/StandardShaderMaterialParameterNormalMap.html).
 For an unknown reason, you need to linear invert the colour of the red channel of this texture to make it work properly.
