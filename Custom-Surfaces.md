@@ -5,6 +5,8 @@ This category folder can have one of these names : `Brick`, `Concrete`, `Grass`,
 
 In the category folder you just create, create a new folder and name it with the name of your surface and in this folder you need to at least have `_BaseColorMap.png`, the other file : `_MaskMap.png`, `_NormalMap.png`, `icon.png` & `surface.json` (this one is highly recommended) are optional.
 
+You can find examples of `surface.json` [here](https://github.com/AlphaGaming7780/ExtraAssetsImporter/tree/main/ExempleJSON) or in any mod that add custom surfaces.
+
 I recommend you to use texture of 512×512 to 1024x1024.
 
 > [!NOTE]  
