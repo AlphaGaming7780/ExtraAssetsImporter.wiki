@@ -56,7 +56,7 @@ Here is the step to create an AssetMod:
 
     ```cs
     <ItemGroup>
-        <Reference Include="$(UserDataPath)\.cache\Mods\mods_subscribed\**\ExtraAssetsImporter.dll" Private="False" />
+        <Reference Include="$(UserDataPath)\.cache\Mods\mods_subscribed\80529_*\ExtraAssetsImporter.dll" Private="False" />
     </ItemGroup>
     ```
     And the file should look like this and you should see the ExtraAssetsImporter in your dependency.
