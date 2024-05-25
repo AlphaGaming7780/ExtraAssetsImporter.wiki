@@ -6,12 +6,12 @@ That's why you only need to put the value you changed in the JSON, any other val
 You can find the default JSON for all the asset under and an example on how a JSON file should look like.
 
 ## Custom Surfaces
-    <details>
-    <summary>Default JSON</summary>
+<details>
+<summary>Default JSON</summary>
 
-    ```
-    nuehbbfs
-    ```
-    </details>
+```
+nuehbbfs
+```
+</details>
 
 ## Custom Decals
