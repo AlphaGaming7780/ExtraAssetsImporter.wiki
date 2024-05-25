@@ -216,7 +216,39 @@ You can find the default JSON for all the asset below and an example on how a JS
 <summary>Example JSON</summary>
 
 ```json
-
+{
+{
+    "Float": {
+      "colossal_UVScale": 0.25,
+      "colossal_DecalLayerMask": 3
+    },
+    "Vector": {
+        "colossal_AreaParameters": {
+            "x": 0.5,
+            "y": 4,
+            "z": 0,
+            "w": 0
+        },
+        "colossal_EdgeFadeRange": {
+            "x": 0.5,
+            "y": 0.5,
+            "z": 0,
+            "w": 0
+        },
+        "colossal_EdgeNoise": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 0
+        }
+    },
+    "prefabIdentifierInfos": [
+        {
+            "m_Name": "Asphalt 002",
+            "m_Type": "SurfacePrefab"
+        }
+    ]
+}
 ```
 </details>
 
