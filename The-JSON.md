@@ -216,7 +216,7 @@ You can find the default JSON for all the asset under and an example on how a JS
 <details>
 <summary>Default JSON</summary>
 
-```
+```json
 {
     "UiPriority": 0,
     "Float": {
