@@ -10,7 +10,7 @@ You can find the default JSON for all the asset under and an example on how a JS
     <summary>Default JSON</summary>
 
     ```
-nuehbbfs
+    nuehbbfs
     ```
     </details>
 
