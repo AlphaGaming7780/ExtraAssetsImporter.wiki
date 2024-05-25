@@ -212,6 +212,14 @@ You can find the default JSON for all the asset below and an example on how a JS
 ```
 </details>
 
+<details>
+<summary>Example JSON</summary>
+
+```json
+
+```
+</details>
+
 ## Custom Decals
 <details>
 <summary>Default JSON</summary>
@@ -403,5 +411,13 @@ You can find the default JSON for all the asset below and an example on how a JS
     },
     "prefabIdentifierInfos": []
 }
+```
+</details>
+
+<details>
+<summary>Example JSON</summary>
+
+```json
+
 ```
 </details>
