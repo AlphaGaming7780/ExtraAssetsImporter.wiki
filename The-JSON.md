@@ -230,7 +230,7 @@ You can find the default JSON for all the asset below and an example on how a JS
     "Float": {
         "_Metallic": 1,
         "_Smoothness": 1,
-        "colossal_DecalLayerMask": 0,
+        "colossal_DecalLayerMask": 1,
         "colossal_LodDistanceFactor": 1,
         "_AffectAlbedo": 1,
         "_AffectMetal": 1,
@@ -418,6 +418,23 @@ You can find the default JSON for all the asset below and an example on how a JS
 <summary>Example JSON</summary>
 
 ```json
-
+{
+  "UiPriority": 5571,
+  "Float": {
+    "_Metallic": 0,
+    "_Smoothness": 0,
+    "colossal_DecalLayerMask": 7,
+    "_NormalOpacity": 0.5,
+    "_MetallicOpacity": 0
+  },
+  "Vector": {
+    "colossal_MeshSize": {
+      "x": 5,
+      "y": 1,
+      "z": 5,
+      "w": 0
+    }
+  }
+}
 ```
 </details>
