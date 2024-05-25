@@ -217,7 +217,6 @@ You can find the default JSON for all the asset below and an example on how a JS
 
 ```json
 {
-{
     "Float": {
       "colossal_UVScale": 0.25,
       "colossal_DecalLayerMask": 3
