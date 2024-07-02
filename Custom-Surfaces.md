@@ -1,7 +1,7 @@
 # Custom Surfaces
 To add a custom surface to your game. First you need to [locate the ModsData folder of EAI](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/Locate-the-local-game-folder#how-to-locate-the-local-game-folder), once you find it you can create a folder in it and name it `CustomSurfaces`. You can now create a new folder, this folder is the category of your surface.
 
-This category folder can have one of these names : `Brick`, `Concrete`, `Grass`, `Ground`, `Misc`, `Pavement`, `Rock`, `Sand`, `Tiles` & `Wood`.
+This category folder can have one of these names : `Brick`, `Concrete`, `Grass`, `Ground`, `Misc`, `Pavement`, `Rock`, `Sand`, `Tiles`, `Water` & `Wood`.
 
 In the category folder you just create, create a new folder and name it with the name of your surface and in this folder you need to at least have `_BaseColorMap.png`, the other file : `_MaskMap.png`, `_NormalMap.png`, `icon.png` & `surface.json` (this one is highly recommended) are optional.
 
