@@ -1,7 +1,7 @@
 # Custom Decals
 To add a custom decal to your game. First you need to [locate the ModsData folder of EAI](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/Locate-the-local-game-folder#how-to-locate-the-local-game-folder), once you find it you can create a folder in it and name it `CustomDecals`. You can now create a new folder, this folder is the category of your decal.
 
-This category folder can have one of these names : `Alphabet`, `Beach`, `Graffiti`, `Ground`, `Industry `, `Leaf`, `Misc`, `Numbers`, `Parking`, `Puddles`, `RoadAssets`, `RoadMarkings`, `Stains`, `Trash` and `WallDecor`.
+This category folder can have one of these names : `Alphabet`, `Beach`, `Graffiti`, `Ground`, `Industry`, `Leaf`, `Misc`, `Numbers`, `Parking`, `Puddles`, `RoadAssets`, `RoadMarkings`, `Stains`, `Trash` and `WallDecor`.
 
 In the category folder you just create, create a new folder and name it with the name of your decal and in this folder you need to at least have `_BaseColorMap.png`, the other file : `_MaskMap.png`, `_NormalMap.png`, `icon.png` & `surface.json` (this one is highly recommended) are optional.
 
