@@ -3,7 +3,7 @@ To add a custom decal to your game. First you need to [locate the ModsData folde
 
 This category folder can have one of these names : `Alphabet`, `Beach`, `Graffiti`, `Ground`, `Industry`, `Leaf`, `Misc`, `Numbers`, `Parking`, `Puddles`, `RoadAssets`, `RoadMarkings`, `Stains`, `Trash` and `WallDecor`.
 
-In the category folder you just create, create a new folder and name it with the name of your decal and in this folder you need to at least have `_BaseColorMap.png`, the other file : `_MaskMap.png`, `_NormalMap.png`, `icon.png` & `surface.json` (this one is highly recommended) are optional.
+In the category folder you just create, create a new folder and name it with the name of your decal and in this folder you need to at least have `_BaseColorMap.png`, the other file : `_MaskMap.png`, `_NormalMap.png`, `icon.png` & `decal.json` (this one is highly recommended) are optional.
 
 You can find an example of `decal.json` [here](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/The-JSON) or in any mod that add custom decals.
 
