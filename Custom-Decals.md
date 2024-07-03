@@ -14,20 +14,16 @@ I recommend you to use texture of 512×512 to 1024x1024.
 
 ## _BaseColorMap
 The base colour map, is the texture of the surface, here is some example of _BaseColorMap  
-![_BaseColorMap](https://github.com/AlphaGaming7780/ExtraLandscapingTools/assets/69048433/5f3381bb-e913-4d4b-aef8-a95e365efc3b)
-![_BaseColorMap](https://github.com/AlphaGaming7780/ExtraLandscapingTools/assets/69048433/87e3b156-12f6-4def-a9db-b9fa1d883137)
+![_BaseColorMap](https://github.com/AlphaGaming7780/ExtraAssetsImporter/assets/69048433/348c4f77-4169-4bb7-be73-89a66737a41d)
 
 ## _NormalMap
 The normal map, is the texture that add shadow to the surface, to create a 3D effect. It usually looks blue, but for the game it's pink.
 Unity already made a wiki on that [here](https://docs.unity3d.com/2018.3/Documentation/Manual/StandardShaderMaterialParameterNormalMap.html).
 For an unknown reason, you need to linear invert the colour of the red channel of this texture to make it work properly.
 Here is some example of _NormalMap :  
-![_NormalMap](https://github.com/AlphaGaming7780/ExtraLandscapingTools/assets/69048433/1afc4be5-6f32-4025-86b7-f4c48100315a)
-![_NormaMap](https://github.com/AlphaGaming7780/ExtraLandscapingTools/assets/69048433/0ca57df1-007b-429f-8eea-3b2deb7b2566)
-
+![_NormalMap](https://github.com/AlphaGaming7780/ExtraAssetsImporter/assets/69048433/384b8f30-ae66-478b-bdfb-b9c4a1f800f6)
 
 ## _MaskMap
 This texture is a combination of multiple one, Unity made a good wiki for that [here](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Mask-Map-and-Detail-Map.html#mask-map)
 Here is some example of _MaskMap:  
-![_MaskMap](https://github.com/AlphaGaming7780/ExtraLandscapingTools/assets/69048433/6584809a-4981-4720-8a35-c5e01afc9779)
-![_MaskMap](https://github.com/AlphaGaming7780/ExtraLandscapingTools/assets/69048433/8a9812b7-1b45-42ec-a4fb-128caf805cf8)
+![_MaskMap](https://github.com/AlphaGaming7780/ExtraAssetsImporter/assets/69048433/8acb236a-9d6d-4401-a1be-c44146281100)
