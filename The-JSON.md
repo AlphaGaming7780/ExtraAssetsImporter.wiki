@@ -12,6 +12,7 @@ You can find the default JSON for all the asset below and an example on how a JS
 ```json
 {
     "UiPriority": 0,
+    "m_Roundness": 0.5,
     "Float": {
         "_Metallic": 1,
         "_Smoothness": 1,
