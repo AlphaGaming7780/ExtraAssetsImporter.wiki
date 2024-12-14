@@ -1,10 +1,20 @@
 # Custom NetLanes
 
+To create a NetLanes you need to create a folder named `CustomNetLanes` in `ModsData/ExtraAssetsImporter`.
+
+In this folder, create a new folder. This folder is the category of your NetLanes, name this folder with one of the following category name : `RoadMarking`, `Fence`, `Misc`.
+
+Next, create a new folder in the category folder and name it with the name of your asset.
+
+For now EAI only support decal netlane, to do a decal netlane you just have to move the decal files (all the PNG and the `decal.json`) in your asset folder.
+
+Next, create a `netLane.json` and copy past the default content, you can find it below.
+
 ## JSON
 
 File name : `netLane.json`
 
-Default content : 
+### Default content : 
 ```json
 {
     "UiPriority": 0,
