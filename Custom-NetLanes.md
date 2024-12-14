@@ -1,6 +1,7 @@
 # Custom NetLanes
 
-Custom NetLanes are only available in DEV version of EAI, if you want to access DEV version ask me on Discord.
+> [WARNING]
+> Custom NetLanes are only available in DEV version of EAI, if you want to access DEV version ask me on Discord.
 
 To create a NetLanes you need to create a folder named `CustomNetLanes` in `ModsData/ExtraAssetsImporter`.
 
