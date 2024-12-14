@@ -65,6 +65,66 @@ foreach (MaterialLibrary.MaterialDescription material in AssetDatabase.global.re
 }
 ```
 
+## DefaultDecal
+
+```
+Float : _Metallic
+Float : _Smoothness
+Float : colossal_DecalLayerMask
+Float : _DecalColorMask0
+Float : _DecalColorMask1
+Float : _DecalColorMask2
+Float : _DecalColorMask3
+Float : _DrawOrder
+Float : _AffectAlbedo
+Float : _AffectNormal
+Float : _AffectMetal
+Float : _AffectSmoothness
+Float : colossal_LodDistanceFactor
+Float : _DecalMeshBiasType
+Float : _DecalMeshDepthBias
+Float : _DecalMeshViewBias
+Float : _DecalStencilRef
+Float : _DecalStencilWriteMask
+Float : _MetallicAlphaSource
+Float : _MetallicOpacity
+Float : _NormalAlphaSource
+Float : _NormalOpacity
+Vector : _BaseColor
+Vector : unity_Lightmaps_ST
+Vector : unity_Lightmaps_TexelSize
+Vector : unity_Lightmaps_HDR
+Vector : unity_LightmapsInd_ST
+Vector : unity_LightmapsInd_TexelSize
+Vector : unity_LightmapsInd_HDR
+Vector : unity_ShadowMasks_ST
+Vector : unity_ShadowMasks_TexelSize
+Vector : unity_ShadowMasks_HDR
+Vector : _BaseColorMap_ST
+Vector : _BaseColorMap_TexelSize
+Vector : _BaseColorMap_HDR
+Vector : _MaskMap_ST
+Vector : _MaskMap_TexelSize
+Vector : _MaskMap_HDR
+Vector : _NormalMap_ST
+Vector : _NormalMap_TexelSize
+Vector : _NormalMap_HDR
+Vector : _VTUVs0
+Vector : _VTUVs1
+Vector : colossal_MeshSize
+Vector : colossal_TextureArea
+Vector : DefaultPVTStack_ST
+Vector : DefaultPVTStack_TexelSize
+Vector : DefaultPVTStack_HDR
+Texture : unity_Lightmaps
+Texture : unity_LightmapsInd
+Texture : unity_ShadowMasks
+Texture : _BaseColorMap
+Texture : _MaskMap
+Texture : _NormalMap
+Texture : DefaultPVTStack
+```
+
 ## CurvedDecal
 
 ```
