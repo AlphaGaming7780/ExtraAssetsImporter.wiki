@@ -37,10 +37,9 @@ CurvedDecalColorOnly
 ```
 
 You can get this list using this
-```
-			foreach (MaterialLibrary.MaterialDescription material in AssetDatabase.global.resources.materialLibrary.m_Materials)
-			{
-				Logger.Info(material.m_Material.name);
-
-            }
+``` C#
+foreach (MaterialLibrary.MaterialDescription material in AssetDatabase.global.resources.materialLibrary.m_Materials)
+{
+	Logger.Info(material.m_Material.name);
+}
 ```
