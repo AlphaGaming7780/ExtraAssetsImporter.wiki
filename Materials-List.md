@@ -40,6 +40,6 @@ You can get this list using this
 ``` C#
 foreach (MaterialLibrary.MaterialDescription material in AssetDatabase.global.resources.materialLibrary.m_Materials)
 {
-	Logger.Info(material.m_Material.name);
+	Log.Info(material.m_Material.name); // print the name somewhere.
 }
 ```
