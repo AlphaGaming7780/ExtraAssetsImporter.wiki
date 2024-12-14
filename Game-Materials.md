@@ -68,7 +68,7 @@ foreach (MaterialLibrary.MaterialDescription material in AssetDatabase.global.re
 ```
 
 ## DefaultDecal
-
+Shader name : `BH/Decals/DefaultDecalShader`
 ```
 Float : _Metallic
 Float : _Smoothness
@@ -128,7 +128,7 @@ Texture : DefaultPVTStack
 ```
 
 ## CurvedDecal
-
+Shader name : `BH/Decals/CurvedDecalShader`
 ```
 Float : _Metallic
 Float : _Smoothness
