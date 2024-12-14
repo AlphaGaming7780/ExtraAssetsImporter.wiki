@@ -9,7 +9,7 @@ In this folder, create a new folder. This folder is the category of your NetLane
 
 Next, create a new folder in the category folder and name it with the name of your asset.
 
-For now EAI only support decal netlane, to do a decal netlane you just have to move the decal files (all the PNG and the `decal.json`) in your asset folder.
+For now EAI only support decal net lane, to do a decal net lane you just have to move the decal files (all the PNG and the `decal.json`) in your asset folder.
 
 Next, create a `netLane.json` and copy past the default content, you can find it below.
 
