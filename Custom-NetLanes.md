@@ -3,7 +3,7 @@
 > [!WARNING]
 > Custom NetLanes are only available in DEV version of EAI, if you want to access DEV version ask me on Discord.
 
-To create a NetLanes you need to create a folder named `NetLaneGeometryPrefab` in `ModsData/ExtraAssetsImporter`.
+To create a NetLanes you need to create a folder named `CustomNetLanes` in `ModsData/ExtraAssetsImporter`.
 
 In this folder, create a new folder. This folder is the category of your NetLanes, name this folder with one of the following category name : `RoadMarking`, `Fence`, `Misc`.
 
