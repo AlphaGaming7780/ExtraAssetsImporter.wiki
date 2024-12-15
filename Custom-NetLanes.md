@@ -5,7 +5,7 @@
 
 To create a NetLanes you need to create a folder named `CustomNetLanes` in `ModsData/ExtraAssetsImporter`.
 
-In this folder, create a new folder. This folder is the category of your NetLanes, name this folder with one of the following category name : `RoadMarking`, `Fence`, `Misc`.
+In this folder, create a new folder. This folder is the category of your NetLanes, name this folder with one of the following category name : `RoadMarking`, `Roadway`, `Fence`, `Misc`.
 
 Next, create a new folder in the category folder and name it with the name of your asset.
 
