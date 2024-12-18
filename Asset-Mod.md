@@ -94,7 +94,7 @@ Here is the step to create an AssetMod:
     private string pathToModFolder;
     ```
     
-    Next add this lines in the OnLoad method (there is an image under).
+    Next add these lines in the OnLoad method (there is an image under).
     ```c#
     if (!GameManager.instance.modManager.TryGetExecutableAsset(this, out var asset)) return;
 
