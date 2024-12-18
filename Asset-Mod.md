@@ -96,6 +96,8 @@ Here is the step to create an AssetMod:
     
     Next add this lines in the OnLoad method (there is an image under).
     ```c#
+    if (!GameManager.instance.modManager.TryGetExecutableAsset(this, out var asset)) return;
+
     pathToModFolder = $"{new FileInfo(asset.path).DirectoryName}";
 
     ExtraAssetsImporter.EAI.LoadCustomAssets(pathToModFolder);
