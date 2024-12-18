@@ -110,7 +110,7 @@ Here is the step to create an AssetMod:
     </details>
 
 > [!NOTE]
-> If you can also remove the line 19 and 20 in the screen above it would be perfect.
+> If you can also remove the line 11, 17, 19, 20 and 30 in the screen above, it would be perfect.
 
 9. Now let's add the custom assets to the mod. For that you need to create your `CustomAssets` folder in the project folder and then move all the custom assets folder (`CustomSurfaces`, `CustomDecals`) in this `CustomAssets` folder.
     <details>
