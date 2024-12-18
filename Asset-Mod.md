@@ -87,7 +87,9 @@ Here is the step to create an AssetMod:
 
 8. Now that you have ExtraAssetsImporter as dependency we can create create the asset mod.
     
-    For that double click on the Mod.cs file and start by adding this line before the OnLoad method (there is an image under).
+    For that double click on the Mod.cs file and start by deleting all the content in the `OnLoad` and in the `OnDispose` function, also delete `public static ILog Log` line (there is an image under). 
+    
+    Now add this line before the OnLoad method (there is an image under).
     ```c#
     private string pathToModFolder;
     ```
@@ -103,14 +105,11 @@ Here is the step to create an AssetMod:
     ExtraAssetsImporter.EAI.UnLoadCustomAssets(pathToModFolder);
     ```
     <details>
-    <summary>The content of the file should look like this.</summary>
+    <summary>The content of the file should look like this at the end.</summary>
 
     ![AssetMod](Images/AssetMod/image-9.png)
 
     </details>
-
-> [!NOTE]
-> If you can also remove the line 11, 17, 19, 20 and 30 in the screen above, it would be perfect.
 
 9. Now let's add the custom assets to the mod. For that you need to create your `CustomAssets` folder in the project folder and then move all the custom assets folder (`CustomSurfaces`, `CustomDecals`) in this `CustomAssets` folder.
     <details>
