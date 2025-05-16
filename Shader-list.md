@@ -1,4 +1,4 @@
-´´´
+```
 Sprites/Default
 Hidden/BlitCopy
 Hidden/BlitCopyWithDepth
@@ -178,13 +178,13 @@ Hidden/ScriptableRenderPipeline/ShadowClear
 Hidden/HDRP/ProbeVolumeDebug
 Hidden/HDRP/CopyDepthBuffer
 Hidden/HDRP/PreIntegratedFGD_Marschner
-´´´
+```
 
-´´´C#
+```C#
 Shader[] shaders = Resources.FindObjectsOfTypeAll<Shader>();
 
 foreach (Shader shader in shaders)
 {
     Logger.Info(shader.name);
 }
-´´´
+```
