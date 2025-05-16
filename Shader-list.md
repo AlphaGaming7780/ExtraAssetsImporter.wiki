@@ -188,3 +188,60 @@ foreach (Shader shader in shaders)
     Logger.Info(shader.name);
 }
 ```
+
+## Shader Graphs/OverlayCurve
+```
+Shader Graphs/OverlayCurve | Float : _SrcBlend
+Shader Graphs/OverlayCurve | Float : _DstBlend
+Shader Graphs/OverlayCurve | Float : _AddPrecomputedVelocity
+Shader Graphs/OverlayCurve | Float : _AlphaCutoffEnable
+Shader Graphs/OverlayCurve | Float : _AlphaDstBlend
+Shader Graphs/OverlayCurve | Float : _AlphaSrcBlend
+Shader Graphs/OverlayCurve | Float : _BlendMode
+Shader Graphs/OverlayCurve | Float : _CullMode
+Shader Graphs/OverlayCurve | Float : _CullModeForward
+Shader Graphs/OverlayCurve | Float : _DepthOffsetEnable
+Shader Graphs/OverlayCurve | Float : _DoubleSidedEnable
+Shader Graphs/OverlayCurve | Float : _DoubleSidedGIMode
+Shader Graphs/OverlayCurve | Float : _DoubleSidedNormalMode
+Shader Graphs/OverlayCurve | Float : _EnableBlendModePreserveSpecularLighting
+Shader Graphs/OverlayCurve | Float : _EnableFogOnTransparent
+Shader Graphs/OverlayCurve | Float : _OpaqueCullMode
+Shader Graphs/OverlayCurve | Float : _StencilRef
+Shader Graphs/OverlayCurve | Float : _StencilRefDepth
+Shader Graphs/OverlayCurve | Float : _StencilRefDistortionVec
+Shader Graphs/OverlayCurve | Float : _StencilRefMV
+Shader Graphs/OverlayCurve | Float : _StencilWriteMask
+Shader Graphs/OverlayCurve | Float : _StencilWriteMaskDepth
+Shader Graphs/OverlayCurve | Float : _StencilWriteMaskDistortionVec
+Shader Graphs/OverlayCurve | Float : _StencilWriteMaskMV
+Shader Graphs/OverlayCurve | Float : _SurfaceType
+Shader Graphs/OverlayCurve | Float : _TransparentBackfaceEnable
+Shader Graphs/OverlayCurve | Float : _TransparentCullMode
+Shader Graphs/OverlayCurve | Float : _TransparentDepthPostpassEnable
+Shader Graphs/OverlayCurve | Float : _TransparentDepthPrepassEnable
+Shader Graphs/OverlayCurve | Float : _TransparentSortPriority
+Shader Graphs/OverlayCurve | Float : _TransparentWritingMotionVec
+Shader Graphs/OverlayCurve | Float : _TransparentZWrite
+Shader Graphs/OverlayCurve | Float : _UseShadowThreshold
+Shader Graphs/OverlayCurve | Float : _ZTestDepthEqualForOpaque
+Shader Graphs/OverlayCurve | Float : _ZTestTransparent
+Shader Graphs/OverlayCurve | Float : _ZWrite
+Shader Graphs/OverlayCurve | Float : colossal_DecalLayerMask
+Shader Graphs/OverlayCurve | Float : _RenderQueueType
+Shader Graphs/OverlayCurve | Float : _ConservativeDepthOffsetEnable
+Shader Graphs/OverlayCurve | Vector : _EmissionColor
+Shader Graphs/OverlayCurve | Vector : _DoubleSidedConstants
+Shader Graphs/OverlayCurve | Vector : unity_Lightmaps_ST
+Shader Graphs/OverlayCurve | Vector : unity_Lightmaps_TexelSize
+Shader Graphs/OverlayCurve | Vector : unity_Lightmaps_HDR
+Shader Graphs/OverlayCurve | Vector : unity_LightmapsInd_ST
+Shader Graphs/OverlayCurve | Vector : unity_LightmapsInd_TexelSize
+Shader Graphs/OverlayCurve | Vector : unity_LightmapsInd_HDR
+Shader Graphs/OverlayCurve | Vector : unity_ShadowMasks_ST
+Shader Graphs/OverlayCurve | Vector : unity_ShadowMasks_TexelSize
+Shader Graphs/OverlayCurve | Vector : unity_ShadowMasks_HDR
+Shader Graphs/OverlayCurve | Texture : unity_Lightmaps
+Shader Graphs/OverlayCurve | Texture : unity_LightmapsInd
+Shader Graphs/OverlayCurve | Texture : unity_ShadowMasks
+```
