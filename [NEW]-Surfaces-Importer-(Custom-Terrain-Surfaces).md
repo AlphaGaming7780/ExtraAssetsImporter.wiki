@@ -36,7 +36,7 @@ Surfaces/
 ```
 
 ## Material.json
-```
+```json
 {
     "MaterialName": null,
     "ShaderName": null,
