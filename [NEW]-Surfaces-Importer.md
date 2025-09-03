@@ -1,5 +1,5 @@
 ## Folder structure
-Under the Surfaces root, each category (`Brick`, `Concrete`, `Grass`, `Ground`, `Misc`, `Pavement`, `Rock`, `Sand`, `Tiles`, `Water` & `Wood`) has subfolders for each surface asset. For example:
+Under the `Surfaces` root, each category (`Brick`, `Concrete`, `Grass`, `Ground`, `Misc`, `Pavement`, `Rock`, `Sand`, `Tiles`, `Water` & `Wood`) has subfolders for each surface asset. For example:
 ```
 Surfaces/
  └── Ground/
