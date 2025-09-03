@@ -1,5 +1,5 @@
 ## Folder structure
-Under the Decals root, each category (`Alphabet`, `Beach`, `Graffiti`, `Ground`, `Industry`, `Leaf`, `Misc`, `Numbers`, `Parking`, `Puddles`, `RoadAssets`, `RoadMarkings`, `Stains`, `Trash` and `WallDecor`) has subfolders for each decal asset. For example:
+Under the `Decals` root, each category (`Alphabet`, `Beach`, `Graffiti`, `Ground`, `Industry`, `Leaf`, `Misc`, `Numbers`, `Parking`, `Puddles`, `RoadAssets`, `RoadMarkings`, `Stains`, `Trash` and `WallDecor`) has subfolders for each decal asset. For example:
 ```
 Decals/
  └── Ground/
