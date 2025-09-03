@@ -9,6 +9,12 @@ Welcome to the ExtraAssetsImporter wiki!
 > Why creating a mod is better? To avoid save break (white box everywhere in your save and in other people saves if you share it without being in a mod)  
 
 # Table of content
+- [New Importers](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/%5BNew%5D-Importers-(Alpha))
+  - [Surfaces Importer](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/%5BNEW%5D-Surfaces-Importer)
+  - [Decals Importer](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/%5BNEW%5D-Decals-Importer)
+  - [Net Lanes Decals Importer]()
+  - [Localization Importer]()
+  - [Asset Pack Importer]()
 - Importers
   - [Custom Decals](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/Custom-Decals)
   - [Custom Surface](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/Custom-Surfaces)
