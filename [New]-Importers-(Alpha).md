@@ -23,3 +23,14 @@ Example: `NetLanesDecal/RoadMarking/Crosswalk/...` for a “Crosswalk” decal i
 - **Asset Pack**: Your mod’s root folder contains an `AssetPack.json` defining the pack. An optional SVG icon file (named after your mod) can be provided for the pack’s icon.
 
 Each asset folder (for a specific surface, decal, etc.) should include certain image files and JSON configs as described below. Generally, the importers look for a base color texture (required or optional), optional normal/mask textures, an optional icon image, and a JSON configuration file. The game will load all supported assets from these folders when the mod’s importers run.
+
+More about each importer : 
+- [Surfaces Importer](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/%5BNEW%5D-Surfaces-Importer)
+- [Decals Importer](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/%5BNEW%5D-Decals-Importer)
+- [Net Lanes Decals Importer]()
+- [Localization Importer]()
+- [Asset Pack Importer]()
+
+More about the new importers features :
+- [Texture Referencing]()
+- [Components Support]()
