@@ -16,6 +16,6 @@ Welcome to the ExtraAssetsImporter wiki!
   - [Localization Importer]()
   - [Asset Pack Importer]()
 - Old Importers
-  - [Custom Decals](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/Custom-Decals)
-  - [Custom Surface](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/Custom-Surfaces)
+  - [Custom Decals](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/%5BOLD%5D-Custom-Decals)
+  - [Custom Surface](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/%5BOLD%5D-Custom-Surfaces)
 - Create an [Assets Mod](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/Asset-Mod).
