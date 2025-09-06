@@ -32,5 +32,5 @@ More about each importer :
 - [Asset Pack Importer]()
 
 More about the new importers features :
-- [Texture Referencing]()
+- [Texture Sharing]()
 - [Components Support]()
