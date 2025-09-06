@@ -32,5 +32,5 @@ More about each importer :
 - [Asset Pack Importer]()
 
 More about the new importers features :
-- [Texture Sharing]()
+- [Texture Sharing](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/%5BNEW%5D-Texture-Sharing)
 - [Components Support]()
