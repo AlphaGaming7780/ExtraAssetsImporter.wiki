@@ -106,6 +106,7 @@ python JsonMigratorToEAI2.py --force-8bit-types BaseColorMap NormalMap
 ---
 
 ## 📁 Expected Folder Structure
+```
 MyModFolder/ 
 │ 
 ├─ JsonMigratorToEAI2.py 
@@ -123,6 +124,7 @@ MyModFolder/
 │ └─ ... 
 ├─ NetLanesDecal/ 
 │ └─ ...
+```
 ---
 
 ## 🧠 License
