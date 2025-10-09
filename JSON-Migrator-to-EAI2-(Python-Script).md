@@ -105,7 +105,6 @@ python JsonMigratorToEAI2.py --force-8bit-types _BaseColorMap _NormalMap
 ## 📁 Expected Folder Structure
 ```
 MyModFolder/ 
-│ 
 ├─ JsonMigratorToEAI2.py 
 ├─ CustomSurfaces/ 
 │ └─ Category/AssetName/surface.json + textures 
