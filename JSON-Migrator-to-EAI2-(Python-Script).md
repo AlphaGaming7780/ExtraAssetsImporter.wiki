@@ -5,7 +5,7 @@ This [Python script](https://github.com/AlphaGaming7780/ExtraAssetsImporter/blob
 It can:
 - Convert legacy `surface.json`, `decal.json`, and `netlane.json` files to the new `Prefab.json` + `Material.json` structure.
 - Automatically fix pink Normal Maps for surfaces.
-- Optionally convert textures to 8-bit to reduce file size.
+- Optionally convert textures to 8-bit to reduce file size (**Enabled by default.**).
 - Share identical textures across assets by replacing duplicates with a small JSON reference.
 
 ---
