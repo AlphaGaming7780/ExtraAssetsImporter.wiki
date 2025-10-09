@@ -58,14 +58,14 @@ python JsonMigratorToEAI2.py
 
 ## 📝 Command-line Arguments
 
-| Argument                               | Required                               | Description                               |
-| -------------------------------------- | -------------------------------------- | ----------------------------------------- |
-| `--format {surfaces,decals,netlanes}`  | ✅ if using `--input` or `--input-dir` | Specifies which asset type to process.  |
-| `--input-dir DIR`                      | ❌                                     | Path to old importer folder (processed recursively). |
-| `--output-dir DIR`                     | ❌                                     | Output base directory. Defaults to `Surfaces`, `Decals` or `NetLanesDecal` depending on format. |
-| `--fail-fast`                          | ❌                                     | Stop the script on the first error instead of continuing.                                       |
-| `--force-8bit` / `--no-force-8bit`     | ❌                                     | Enable or disable automatic conversion of textures to 8-bit. **Enabled by default.**            |
-| `--force-8bit-types {_BaseColorMap,_MaskMap,_NormalMap}`| ❌                    | Specify which texture types to apply 8-bit conversion to. Defaults to all three.                |
+| Argument                               | Required                                    | Description                             |
+| -------------------------------------- | ------------------------------------------- | --------------------------------------- |
+| `--format {surfaces,decals,netlanes}`  | ✅ if using `--input-dir` or `--output-dir` | Specifies which asset type to process.  |
+| `--input-dir DIR`                      | ❌ | Path to old importer folder (processed recursively). |
+| `--output-dir DIR`                     | ❌ | Output base directory. Defaults to `Surfaces`, `Decals` or `NetLanesDecal` depending on format. |
+| `--fail-fast`                          | ❌ | Stop the script on the first error instead of continuing. |
+| `--force-8bit` / `--no-force-8bit`     | ❌ | Enable or disable automatic conversion of textures to 8-bit. **Enabled by default.** |
+| `--force-8bit-types {_BaseColorMap,_MaskMap,_NormalMap}`| ❌ | Specify which texture types to apply 8-bit conversion to. Defaults to all three. |
 
 ---
 
