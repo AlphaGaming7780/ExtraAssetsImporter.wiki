@@ -116,7 +116,9 @@ MyModFolder/
 │ └─ ... 
 ├─ CustomNetLanes/ 
 │ └─ ...
-After migration, the output will look like:
+```
+After migration, the output will look like: ( NOTE : I removed the old folder, but the script doesn't remove them)
+```
 MyModFolder/ 
 ├─ Surfaces/ 
 │ └─ Category/AssetName/Prefab.json + Material.json + textures 
