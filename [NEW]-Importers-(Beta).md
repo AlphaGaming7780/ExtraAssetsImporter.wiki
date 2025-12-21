@@ -20,7 +20,7 @@ Example: `Decals/Graffiti/StreetArt1/...` for a decal “StreetArt1” in catego
 - **Net Lanes Decals**: Use a root folder called `NetLanesDecal`. Within, make category subfolders (e.g. `RoadMarking`, `Roadway`), then a folder for each net lane decal asset.  
 Example: `NetLanesDecal/RoadMarking/Crosswalk/...` for a “Crosswalk” decal in category “RoadMarking”.
 - **Localization**: Use a folder named `Localization` containing JSON files for each locale (language) you support (e.g. `en-US.json`, `fr-FR.json`). See Localization Importer section.
-- **Asset Pack**: Your mod’s root folder contains an `AssetPack.json` defining the pack. An optional SVG icon file (named after your mod) can be provided for the pack’s icon.
+- **Asset Pack**: Your mod’s root folder contains an `AssetPack.json` defining the pack. An optional PNG or SVG icon file (named after your mod) can be provided for the pack’s icon.
 
 Each asset folder (for a specific surface, decal, etc.) should include certain image files and JSON configs as described below. Generally, the importers look for a base color texture (required or optional), optional normal/mask textures, an optional icon image, and a JSON configuration file. The game will load all supported assets from these folders when the mod’s importers run.
 
