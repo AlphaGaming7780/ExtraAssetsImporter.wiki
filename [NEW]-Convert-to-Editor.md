@@ -8,6 +8,9 @@ This page explains how to convert an **EAI Asset Pack mod** into a **standalone 
 >
 > Any wiki page prefixed with **[NEW]** refers to the new importers.
 
+> [!IMPORTANT]
+> This feature is still in **beta**. Use it at your own risk, make backups of your data, and avoid impacting other users.
+
 > [!WARNING]
 > Standalone Asset Pack mods **do not support ExtraAssetMenu** for now.  
 > You must manually place your objects into a base game menu or use **Find It**.
