@@ -102,10 +102,9 @@ Here is the step to create an AssetMod:
 
     ExtraAssetsImporter.EAI.LoadCustomAssets(pathToModFolder);
     ```
-    And alos add this line in the OnDispose method (there is an image under).
-    ```c#
-    ExtraAssetsImporter.EAI.UnLoadCustomAssets(pathToModFolder);
-    ```
+    > [!NOTE]
+    > Older versions of this guide also called `ExtraAssetsImporter.EAI.UnLoadCustomAssets(pathToModFolder);` in the `OnDispose` method. This method is now obsolete and does nothing useful: you don't need it anymore, and you can remove it from existing mods.
+
     <details>
     <summary>The content of the file should look like this at the end.</summary>
 
@@ -113,7 +112,22 @@ Here is the step to create an AssetMod:
 
     </details>
 
-9. Now let's add the custom assets to the mod. For that you need to create your `CustomAssets` folder in the project folder and then move all the custom assets folder (`CustomSurfaces`, `CustomDecals`) in this `CustomAssets` folder.
+9. Now let's add the custom assets to the mod. For that you need to create your `CustomAssets` folder in the project folder and then move all your custom assets folders in this `CustomAssets` folder. Everything in `CustomAssets` is copied to the root of your mod when you build it.
+
+    - For the [new importers](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/%5BNEW%5D-Importers) (recommended): `Decals`, `Surfaces`, `NetLanesDecal`, `Localization`, and the `AssetPack.json` file (with its optional `<ModName>.svg` icon).
+    - For the old importers: `CustomSurfaces`, `CustomDecals`, `CustomNetLanes`.
+
+    ```
+    CustomAssets/
+     ├── AssetPack.json
+     ├── Localization/
+     ├── Decals/
+     ├── Surfaces/
+     └── NetLanesDecal/
+    ```
+
+    > [!IMPORTANT]
+    > The name of your mod's `.dll` (before the first `_`) is part of the prefab name of every asset. Don't rename your project once your assets are released, or they will be missing in existing saves.
     <details>
     <summary>Like this</summary>
 
