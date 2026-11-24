@@ -27,6 +27,7 @@ Welcome to the ExtraAssetsImporter wiki!
   - [The JSON (`surface.json` / `decal.json`)](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/The-JSON)
   - [Upgrade from the old importers](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/Upgrade-from-the-old-importers)
   - [JSON Migrator to EAI2 (Python Script)](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/JSON-Migrator-to-EAI2-(Python-Script))
+- [Move an EAI asset to the game editor](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/Move-an-EAI-asset-to-the-game-editor)
 - [Settings and Database](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/Settings-and-Database)
 - [Locate the local game folder](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/Locate-the-local-game-folder)
 - Create an [Assets Mod](https://github.com/AlphaGaming7780/ExtraAssetsImporter/wiki/Asset-Mod).
